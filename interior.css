@@ -1,0 +1,365 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: white;
+    /* padding: 20px; */
+}
+
+div.whole-body {
+    /* background-color: rgb(94, 64, 42); */
+}
+div.sec-one-container {
+    /* margin: 20px 20px 0 20px; */
+    background-color: white;
+    border-radius: 4px 4px 0 0;
+}
+/* NAV section */
+
+nav {
+    padding-top: 20px;
+}
+UL {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: none;
+}
+
+ul li a {
+    display: block;
+    text-align: center;
+    padding: 8px 10px ;
+    text-decoration: none;
+    color: rgb(183, 192, 201);
+}
+
+nav ul li p {
+    padding: 8px 10px ;
+    position: absolute;
+    left: 5%;
+    margin-top: 0;
+}
+
+nav ul li button {
+    background-color: black;
+    color: white;
+    position: absolute;
+    padding: 8px 10px ;
+    border: none;
+    right: 5%;
+    margin-top: 0px;
+}
+
+nav ul li a.home-nav {
+    color: black;
+    text-decoration: underline;
+}
+
+/* SEC-ONE */
+div.sec-one {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.left-sec {
+    margin: 80px 10px 0 40px;
+    flex-grow: 3;
+    /* position: relative; */
+}
+
+.left-sec-content {
+    display: flex;
+}
+
+.left-sec p {
+    align-self: center;
+    width: 280px;
+    /* margin-left: 0; */
+}
+
+.sec-one-left-image {
+    width: 400px;
+    margin-left: 3px;
+}
+
+.left-sec h1 {
+    font-size: 80px;
+    position: absolute;
+    margin-left: 215px;
+    top: 310px;
+}
+
+.left-sec h1 span {
+    color: white;
+}
+
+.right-sec {
+    margin: 80px 40px 0 40px;
+    flex-grow: 1;
+}
+
+.right-sec p {
+    margin: 10px 0;
+}
+
+.right-sec button {
+    margin: 10px 0;
+    padding: 8px;
+    background-color: white;
+    border: 1px solid black ;
+}
+.sec-one-right-image {
+    width: 400px;
+    margin: 10px 0;
+}
+
+/* SEC-TWO */
+div.sec-two-container {
+    background-color: black;
+    padding: 2%;
+    color: white;
+    display: flex;
+    flex-direction: row;
+}
+
+div.sec-two-left {
+    width: 50%;
+}
+
+.sec-two-left img {
+    width: 100%;
+    height: 100%;
+}
+
+div.sec-two-right {
+    padding: 4%;
+}
+
+div.sec-two-right h4, h1, p, button{
+    margin: 20px;
+}
+
+div.sec-two-right span {
+    color: rgb(150, 150, 150);
+}
+
+div.sec-two-right button {
+    padding: 8px;
+}
+
+/* SEC THREE */
+
+div.sec-three-container {
+    display: grid;
+    /* flex-direction: row; */
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+div.sec-three-left {
+    padding: 60px 20px 0;
+}
+div.sec-three-left img {
+    width: 100%;
+    height: 80%;
+}
+
+div.sec-three-middle {
+    padding: 80px 0 0 0;
+    width: 100%;
+}
+
+div.sec-three-middle h1 {
+    font-size: 300%;
+    font-weight: 400;
+}
+div.sec-three-middle p {
+    font-size: 135%;
+}
+
+
+
+
+div.sec-three-right {
+    padding: 30px 20px 0 0;
+}
+div.sec-three-right img {
+    width: 100%;
+    height: 60%;
+}
+div.sec-three-right p {
+    margin: 20px 0 0 0 ;
+    font-size: 150%;
+}
+
+/* SEC FOUR */
+div.sec-four-container {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    padding: 20px;
+}
+
+div.sec-four-left h2 {
+    font-size: 80px;
+    font-weight: 400;
+}
+
+div.first-div {
+    display: grid;
+    grid-template-columns:3fr 1fr ;
+}
+
+div.sec-four-left p {
+    font-size: 30px;
+    margin-left: 0;
+}
+div.sec-four-left h1 {
+    font-size: 100px;
+    margin-left: 0;
+    font-weight: 400;
+}
+div.second-div {
+    display: grid;
+    grid-template-columns:1fr 3fr ;
+}
+div.sec-four-right img {
+    width: 100%;
+}
+
+/* SEC FIVE */
+div.sec-five-container {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+}
+
+/* div.sec-five-left {
+    position: ;
+} */
+
+div.sec-five-left img {
+    /* width: 50%; */
+}
+
+.img1 {
+    position: relative;
+    width: 50%;
+    height: 70%;
+    z-index: 1;
+    margin-left: 20px;
+}
+
+.img2 {
+    width: 35%;
+    height: 480px;
+    position: absolute;
+    z-index: 2;
+    left: 25%;
+    margin-top: 80px;
+}
+
+div.sec-five-right {
+    margin-top: 100px;
+}
+
+div.sec-five-right h1 {
+    font-size: 300%;
+    font-weight: 400;
+}
+
+div.sec-five-right p {
+    font-size: 150%;
+}
+
+/* SEX SIX */
+
+div.sec-six-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+div.sec-six-left {
+    /* align-content: center; */
+    margin-top: 100px;
+}
+
+div.sec-six-left h1 {
+    font-size: 400%;
+    font-weight: 400;
+}
+
+div.sec-six-left p {
+    font-size: 140%;
+}
+
+div.sec-six-left button {
+    margin-top: 0;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid black;
+}
+div.sec-six-right {
+    padding: 20px;
+}
+.sec-six-img1 {
+    width: 100%;
+}
+
+.sec-six-img2 {
+    position: absolute;
+    width: 18%;
+    height: 180px;
+    margin-top: 31%;
+    right: 39%;
+}
+
+/* FOOTER */
+
+div.footer {
+    background-color: rgb(32, 32, 32);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+div.footer-left {
+    align-self: center;
+    font-size: 130%;
+}
+
+div.footer-right h1 {
+    margin-left: 0;
+    font-size: 220%;
+}
+
+div.footer-right input {
+    background-color: rgb(32, 32, 32);
+    color: rgb(61, 61, 61);
+    display: inline-block;
+    border: 1px solid black;
+    border-right:none ;
+    padding: 6px;
+    width: 80%;
+}
+
+div.footer-right p {
+    display: inline-block;
+    position: relative;
+    color: white;
+    left: -20px ;
+}
+
+div.footer-right table {
+    width: 100%;
+    padding-bottom: 20px;
+}
+div.footer-right td {
+    padding-top: 10px;
+}
+
+
